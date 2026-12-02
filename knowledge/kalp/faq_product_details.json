@@ -17,23 +17,23 @@
   },
   {
     "question": "What are the ingredients in a KALP bar? What is a KALP bar made of?",
-    "answer": "All four bars share a premium cocoa base of cocoa mass (60%), cocoa butter, coconut sugar, vanilla extract, and soy lecithin. Each flavour then adds its own ingredients on top of that base. There is no added sugar in any bar."
+    "answer": "All four bars share a premium cocoa base of cocoa mass (60%), cocoa butter, vanilla extract, and soy lecithin. Each flavour then adds its own ingredients on top of that base. The full ingredient list, including the sweetener, is printed on the back of each pack."
   },
   {
     "question": "What are the ingredients in Shahi Gulab?",
-    "answer": "Shahi Gulab uses the premium cocoa base — cocoa mass (60%), cocoa butter, coconut sugar, vanilla extract, and soy lecithin — with natural rose extract added for its floral character."
+    "answer": "Shahi Gulab uses the premium cocoa base — cocoa mass (60%), cocoa butter, vanilla extract, and soy lecithin (full list on the pack) — with natural rose extract added for its floral character."
   },
   {
     "question": "What are the ingredients in Thandi Thandai?",
-    "answer": "Thandi Thandai uses the premium cocoa base — cocoa mass (60%), cocoa butter, coconut sugar, vanilla extract, and soy lecithin — blended with kesar (saffron), elaichi (cardamom), rose, fennel, black pepper, and nuts."
+    "answer": "Thandi Thandai uses the premium cocoa base — cocoa mass (60%), cocoa butter, vanilla extract, and soy lecithin (full list on the pack) — blended with kesar (saffron), elaichi (cardamom), rose, fennel, black pepper, and nuts."
   },
   {
     "question": "What are the ingredients in Sohi Rajbhog?",
-    "answer": "Sohi Rajbhog uses the premium cocoa base — cocoa mass (60%), cocoa butter, coconut sugar, vanilla extract, and soy lecithin — with rajbhog flavour, kesar (saffron), elaichi (cardamom), and vanilla."
+    "answer": "Sohi Rajbhog uses the premium cocoa base — cocoa mass (60%), cocoa butter, vanilla extract, and soy lecithin (full list on the pack) — with rajbhog flavour, kesar (saffron), elaichi (cardamom), and vanilla."
   },
   {
     "question": "What are the ingredients in Nawabi Paan?",
-    "answer": "Nawabi Paan uses the premium cocoa base — cocoa mass (60%), cocoa butter, coconut sugar, vanilla extract, and soy lecithin — capturing the essence of betel leaf (paan) with vanilla."
+    "answer": "Nawabi Paan uses the premium cocoa base — cocoa mass (60%), cocoa butter, vanilla extract, and soy lecithin (full list on the pack) — capturing the essence of betel leaf (paan) with vanilla."
   },
   {
     "question": "Do KALP bars contain milk or dairy? Are they suitable for someone avoiding dairy?",
@@ -49,11 +49,11 @@
   },
   {
     "question": "What are the nutrition facts? How many calories are in a KALP bar?",
-    "answer": "Per 25 g serving, a KALP bar provides approximately 147 kcal of energy, 1.30 g protein, 13.24 g carbohydrates, 9.83 g total fat (8.09 g saturated), 1.56 mg iron, and 57.5 mg magnesium. Added sugar is nil and trans fat is not detected."
+    "answer": "Per 25 g serving, a KALP bar provides approximately 147 kcal of energy, 1.30 g protein, 13.24 g carbohydrates, 9.83 g total fat (8.09 g saturated), 1.56 mg iron, and 57.5 mg magnesium. Trans fat is not detected."
   },
   {
-    "question": "Do KALP bars have added sugar? Are they sugar free or diabetic friendly?",
-    "answer": "KALP bars contain no added sugar — the sweetness comes from coconut sugar and the ingredients themselves, so added sugar is declared as nil. They are not marketed as diabetic-friendly, so please check with your doctor if you are managing blood sugar. The bars contain polyols, which may have a laxative effect if eaten in large amounts."
+    "question": "Do KALP bars contain sugar? Are they sugar free or diabetic friendly?",
+    "answer": "The full ingredient list, including the sweetener, is printed on the back of each pack. KALP bars are not marketed as diabetic-friendly, so please check with your doctor if you are managing blood sugar. The bars contain polyols, which may have a laxative effect if eaten in large amounts."
   },
   {
     "question": "What is the shelf life of a KALP bar? How long does it stay fresh?",
@@ -89,6 +89,6 @@
   },
   {
     "question": "Are KALP bars suitable for children? Are they vegetarian?",
-    "answer": "All KALP bars are vegetarian. They are made with premium ingredients and no added sugar, but Nawabi Paan and Thandi Thandai have bolder spice profiles that suit adults and older children better. Parental discretion is advised for younger children, and pregnant women should consult their doctor before consuming."
+    "answer": "All KALP bars are vegetarian. They are made with premium ingredients. Nawabi Paan and Thandi Thandai have bolder spice profiles that suit adults and older children better. Parental discretion is advised for younger children, and pregnant women should consult their doctor before consuming."
   }
 ]

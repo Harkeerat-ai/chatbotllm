@@ -1,7 +1,7 @@
 [
   {
     "question": "What ingredients are used in each chocolate flavor?",
-    "answer": "Our bars share a premium cocoa base (60% cocoa mass, cocoa butter, coconut sugar, vanilla extract, soy lecithin). Shahi Gulab adds natural rose extract. Thandi Thandai blends kesar (saffron), elaichi (cardamom), rose, fennel, black pepper, and nuts. Sohi Rajbhog features rajbhog flavour with kesar, elaichi, and vanilla. Nawabi Paan captures the essence of betel leaf (paan) with vanilla. All four contain no added sugar."
+    "answer": "Our bars share a premium cocoa base (60% cocoa mass, cocoa butter, vanilla extract, soy lecithin; full list on the pack). Shahi Gulab adds natural rose extract. Thandi Thandai blends kesar (saffron), elaichi (cardamom), rose, fennel, black pepper, and nuts. Sohi Rajbhog features rajbhog flavour with kesar, elaichi, and vanilla. Nawabi Paan captures the essence of betel leaf (paan) with vanilla. The full ingredient list, including the sweetener, is printed on the back of each pack."
   },
   {
     "question": "Are your chocolates made with real cocoa butter?",
@@ -9,11 +9,11 @@
   },
   {
     "question": "How many calories are there in one chocolate bar?",
-    "answer": "Each KALP bar weighs 150g. Per 25g serving, there are 147 kcal. A full bar (150g) contains approximately 882 kcal. Nutritional data per 25g serving: Protein 1.30g, Carbohydrates 13.24g (0g added sugar), Total Fat 9.83g (Saturated 8.09g), Iron 1.56mg, Magnesium 57.5mg. Trans fat is not detected."
+    "answer": "Each KALP bar weighs 150g. Per 25g serving, there are 147 kcal. A full bar (150g) contains approximately 882 kcal. Nutritional data per 25g serving: Protein 1.30g, Carbohydrates 13.24g, Total Fat 9.83g (Saturated 8.09g), Iron 1.56mg, Magnesium 57.5mg. Trans fat is not detected."
   },
   {
     "question": "What is the nutritional information (protein, fat, carbs, sugar)?",
-    "answer": "Per 25g serving (bars are 150g total): Energy 147 kcal (7% RDA), Protein 1.30g (2% RDA), Carbohydrates 13.24g (4% RDA), Added Sugar Nil (0% RDA), Total Fat 9.83g (15% RDA), Saturated Fat 8.09g (40% RDA), Trans Fat Not Detected, Iron 1.56mg (9% RDA), Magnesium 57.5mg (14% RDA). % RDA based on a 2000 kcal reference diet."
+    "answer": "Per 25g serving (bars are 150g total): Energy 147 kcal (7% RDA), Protein 1.30g (2% RDA), Carbohydrates 13.24g (4% RDA), Total Fat 9.83g (15% RDA), Saturated Fat 8.09g (40% RDA), Trans Fat Not Detected, Iron 1.56mg (9% RDA), Magnesium 57.5mg (14% RDA). % RDA based on a 2000 kcal reference diet."
   },
   {
     "question": "Are your chocolates vegetarian or vegan?",
@@ -325,7 +325,7 @@
   },
   {
     "question": "Which flavor is the sweetest?",
-    "answer": "Sohi Rajbhog feels the sweetest due to its rich, warm spices (kesar, elaichi) and rajbhog notes. All bars have no added sugar."
+    "answer": "Sohi Rajbhog feels the sweetest due to its rich, warm spices (kesar, elaichi) and rajbhog notes."
   },
   {
     "question": "Which flavor has the strongest traditional Indian taste?",
@@ -349,7 +349,7 @@
   },
   {
     "question": "Which chocolate has the lowest sugar content?",
-    "answer": "All four flavours are identical — no added sugar, 13.24g carbohydrates per 25g serving with 0g added sugar across all variants."
+    "answer": "All four flavours are identical: 13.24g carbohydrates per 25g serving across all variants."
   },
   {
     "question": "Which flavors pair well together in a gift box?",
@@ -357,7 +357,7 @@
   },
   {
     "question": "What is your premium chocolate collection?",
-    "answer": "All KALP bars are premium — 60% cocoa mass, real cocoa butter, no added sugar, 150g net weight, regularly ₹900 inclusive of GST (₹630 during our Ganesh Chaturthi offer). Four flavours rooted in Indian cultural traditions."
+    "answer": "All KALP bars are premium — 60% cocoa mass, real cocoa butter, 150g net weight, regularly ₹900 inclusive of GST (₹630 during our Ganesh Chaturthi offer). Four flavours rooted in Indian cultural traditions."
   },
   {
     "question": "Do you have Diwali gift hampers?",
